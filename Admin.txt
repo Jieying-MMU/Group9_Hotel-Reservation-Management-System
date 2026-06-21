@@ -1,0 +1,2 @@
+1001 admin admin123
+1002 manager manager123

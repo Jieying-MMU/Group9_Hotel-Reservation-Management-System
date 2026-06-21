@@ -1,0 +1,5 @@
+===== RECEIPT =====
+Booking ID : 1005
+Customer ID : 3
+Room ID : 103
+Total Payment : RM700

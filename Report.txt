@@ -1,0 +1,6 @@
+===== HOTEL REPORT =====
+
+Total Reservations : 3
+Total Revenue : RM1500
+Average Revenue : RM500
+Highest Booking ID : 1008

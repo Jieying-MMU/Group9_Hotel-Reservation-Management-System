@@ -1,0 +1,4 @@
+101 Premium 180 1
+102 Deluxe 250 1
+103 Family 350 1
+105 Budget 120 1
